@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Self Introduction">
+    <meta name="author" content="Megharaj Desale">
+    <title>Self Introduction</title>
+</head>
+
+<body>
+    <h1>Self Introduction</h1>
+
+    <p>
+        Good Morning Sir.
+    </p>
+
+    <p>
+        My name is Megharaj Desale. I have completed my Bachelor of Science in Computer Science from SSVPS College. I am a hardworking, honest, and quick learner. I enjoy learning new skills and improving my knowledge.
+    </p>
+
+    <p>
+        As a fresher, I am eager to gain practical experience and contribute to the growth of an organization while continuously learning and developing my skills.
+    </p>
+
+    <p>
+        Thank you.
+    </p>
+</body>
+</html>
